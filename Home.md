@@ -1,1 +1,1 @@
-Welcome to the open-students wiki!
+Welcome to the OpenStudents Contribution Wiki! In this page, we will detail the process of how you can help us with the development of the OpenStudents Project and advance our progress towards a future where we make tools that are useful from students, for students. To learn more about the project, what our objectives are, and how you can contribute to our repository, feel free to check out the links on the right side of this page.
