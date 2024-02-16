@@ -2,7 +2,7 @@
 
 We're building a future where students have the best possible tools to learn and succeed. We believe those tools should be created with student input at every step. That's where you come in!
 
-##Why Contribute?
+## Why Contribute?
 
 Your work here will have a real impact. You'll help create and improve tools that will be used by students just like you. Your perspective is incredibly valuable.
 
