@@ -34,4 +34,4 @@ A formal guide for running the code of the project will be added in the near fut
 
 ### Where can we ask questions about the project directly?
 
-Make sure to visit our discord server right here: [https://discord.gg/yv7FPBWfMZ]. Over here, we will be discussing any newly planned features, answer questions from the community about the project, and if the project ends up gaining some traction, we might also do some activities with members. Still, our main goal is development of the application, and as such, we are mostly going to be answering questions and taking suggestions through this channel.
+Make sure to visit our discord server right here:[[https://discord.gg/yv7FPBWfMZ]](https://discord.gg/yv7FPBWfMZ). Over here, we will be discussing any newly planned features, answer questions from the community about the project, and if the project ends up gaining some traction, we might also do some activities with members. Still, our main goal is development of the application, and as such, we are mostly going to be answering questions and taking suggestions through this channel.
