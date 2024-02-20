@@ -45,7 +45,7 @@ The OpenStudents community values inclusivity and respect.  Please abide by our 
 
 ## Getting Help
 
-* Refer to the website's FAQ section: [FAQ](https://github.com/ncarvajalc/open-students/wiki#frequently-asked-questions-faq).
+* Refer to the website's FAQ section: [FAQ](https://github.com/OpenStudents-Initiative/open-students/wiki#frequently-asked-questions-faq).
 * Open an issue with your question on GitHub.
 * Connect with us on community platforms (if available).
 
